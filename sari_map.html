@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2a7641933130eecf7e9dfec592190f4a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_2a7641933130eecf7e9dfec592190f4a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2a7641933130eecf7e9dfec592190f4a = L.map(
+                "map_2a7641933130eecf7e9dfec592190f4a",
+                {
+                    center: [36.55, 53.05],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_5cd11d2912447928a508419b3fb0c769 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5cd11d2912447928a508419b3fb0c769.addTo(map_2a7641933130eecf7e9dfec592190f4a);
+        
+    
+            var tile_layer_d83e409999f9b9f3298fdf70b770f943 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d83e409999f9b9f3298fdf70b770f943.addTo(map_2a7641933130eecf7e9dfec592190f4a);
+        
+    
+            var tile_layer_0d6e6d9f531f9f03e0d6e7d5ea60cfa0 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0d6e6d9f531f9f03e0d6e7d5ea60cfa0.addTo(map_2a7641933130eecf7e9dfec592190f4a);
+        
+    
+            var marker_cluster_c0aa4a27e08434e421b0f54be5a8dd39 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_3f3a451e10a35da355dd69a9cfaace06 = L.marker(
+                [36.5638, 53.0587],
+                {
+}
+            ).addTo(marker_cluster_c0aa4a27e08434e421b0f54be5a8dd39);
+        
+    
+            var icon_486f524a26ee1e7063e200e2d6d5b09f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_568be47d03ab0260100d135639041a93 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fea458cef34424c698402e8c9b8b5bef = $(`<div id="html_fea458cef34424c698402e8c9b8b5bef" style="width: 100.0%; height: 100.0%;">میدان ساعت</div>`)[0];
+                popup_568be47d03ab0260100d135639041a93.setContent(html_fea458cef34424c698402e8c9b8b5bef);
+            
+        
+
+        marker_3f3a451e10a35da355dd69a9cfaace06.bindPopup(popup_568be47d03ab0260100d135639041a93)
+        ;
+
+        
+    
+    
+            marker_3f3a451e10a35da355dd69a9cfaace06.bindTooltip(
+                `<div>
+                     میدان ساعت
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3f3a451e10a35da355dd69a9cfaace06.setIcon(icon_486f524a26ee1e7063e200e2d6d5b09f);
+            
+    
+            var marker_23cb6dd18d0c6962a8f242b5f2f34c67 = L.marker(
+                [36.565, 53.056],
+                {
+}
+            ).addTo(marker_cluster_c0aa4a27e08434e421b0f54be5a8dd39);
+        
+    
+            var icon_fca7442e9c469d2a729335d52c45c716 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a14704dc4caada5bdbe7a4d8186881e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e44aec9e1d88062c3ca72a6a61b34c26 = $(`<div id="html_e44aec9e1d88062c3ca72a6a61b34c26" style="width: 100.0%; height: 100.0%;">میدان امام</div>`)[0];
+                popup_a14704dc4caada5bdbe7a4d8186881e0.setContent(html_e44aec9e1d88062c3ca72a6a61b34c26);
+            
+        
+
+        marker_23cb6dd18d0c6962a8f242b5f2f34c67.bindPopup(popup_a14704dc4caada5bdbe7a4d8186881e0)
+        ;
+
+        
+    
+    
+            marker_23cb6dd18d0c6962a8f242b5f2f34c67.bindTooltip(
+                `<div>
+                     میدان امام
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_23cb6dd18d0c6962a8f242b5f2f34c67.setIcon(icon_fca7442e9c469d2a729335d52c45c716);
+            
+    
+            var marker_6167d47a5c52c9743d44c4ce6ea6a3b8 = L.marker(
+                [36.59, 53.115],
+                {
+}
+            ).addTo(marker_cluster_c0aa4a27e08434e421b0f54be5a8dd39);
+        
+    
+            var icon_cecce1df2831dfbf84cc1cc5c61cf750 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ebc0d9943ab4c6cab18972855b60f8e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27f47a210b596ac4fcc18af5c25dcf38 = $(`<div id="html_27f47a210b596ac4fcc18af5c25dcf38" style="width: 100.0%; height: 100.0%;">امام زاده عباس</div>`)[0];
+                popup_ebc0d9943ab4c6cab18972855b60f8e9.setContent(html_27f47a210b596ac4fcc18af5c25dcf38);
+            
+        
+
+        marker_6167d47a5c52c9743d44c4ce6ea6a3b8.bindPopup(popup_ebc0d9943ab4c6cab18972855b60f8e9)
+        ;
+
+        
+    
+    
+            marker_6167d47a5c52c9743d44c4ce6ea6a3b8.bindTooltip(
+                `<div>
+                     امام زاده عباس
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6167d47a5c52c9743d44c4ce6ea6a3b8.setIcon(icon_cecce1df2831dfbf84cc1cc5c61cf750);
+            
+    
+            var marker_c25bf9a9c76af458dc64772bd6c5f83c = L.marker(
+                [36.585, 53.07],
+                {
+}
+            ).addTo(marker_cluster_c0aa4a27e08434e421b0f54be5a8dd39);
+        
+    
+            var icon_38ceb1b5c90745387fa3e6304c2f74a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b795290137672ca682a38a88544e940f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e246d47008cf59cafd497fd4a73c8a06 = $(`<div id="html_e246d47008cf59cafd497fd4a73c8a06" style="width: 100.0%; height: 100.0%;">پارک ملل</div>`)[0];
+                popup_b795290137672ca682a38a88544e940f.setContent(html_e246d47008cf59cafd497fd4a73c8a06);
+            
+        
+
+        marker_c25bf9a9c76af458dc64772bd6c5f83c.bindPopup(popup_b795290137672ca682a38a88544e940f)
+        ;
+
+        
+    
+    
+            marker_c25bf9a9c76af458dc64772bd6c5f83c.bindTooltip(
+                `<div>
+                     پارک ملل
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c25bf9a9c76af458dc64772bd6c5f83c.setIcon(icon_38ceb1b5c90745387fa3e6304c2f74a9);
+            
+    
+            var marker_abb484a8dcf577073930da137be314b7 = L.marker(
+                [36.5657, 53.0603],
+                {
+}
+            ).addTo(marker_cluster_c0aa4a27e08434e421b0f54be5a8dd39);
+        
+    
+            var icon_3e3a1254ef2d40c9bbfe5974cd5417ef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_06a36c4f7c93fa7ddc4cdf9f9001ab95 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_45416782f90ff1f0836ed54a5914b628 = $(`<div id="html_45416782f90ff1f0836ed54a5914b628" style="width: 100.0%; height: 100.0%;">خانه کلبادی</div>`)[0];
+                popup_06a36c4f7c93fa7ddc4cdf9f9001ab95.setContent(html_45416782f90ff1f0836ed54a5914b628);
+            
+        
+
+        marker_abb484a8dcf577073930da137be314b7.bindPopup(popup_06a36c4f7c93fa7ddc4cdf9f9001ab95)
+        ;
+
+        
+    
+    
+            marker_abb484a8dcf577073930da137be314b7.bindTooltip(
+                `<div>
+                     خانه کلبادی
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_abb484a8dcf577073930da137be314b7.setIcon(icon_3e3a1254ef2d40c9bbfe5974cd5417ef);
+            
+    
+            marker_cluster_c0aa4a27e08434e421b0f54be5a8dd39.addTo(map_2a7641933130eecf7e9dfec592190f4a);
+        
+    
+            var poly_line_198671fa046d8221dd3c4c0220d9359b = L.polyline(
+                [[36.5638, 53.0587], [36.565, 53.056], [36.59, 53.115], [36.585, 53.07], [36.5657, 53.0603]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_2a7641933130eecf7e9dfec592190f4a);
+        
+    
+            poly_line_198671fa046d8221dd3c4c0220d9359b.bindTooltip(
+                `<div>
+                     مسیر گردشگری ساری
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var heat_map_cf6f908a5e8174e5cbd22543cd0e5e05 = L.heatLayer(
+                [[36.5633, 53.0601, 370000], [36.4636, 52.8606, 204000], [36.65, 53.3, 100000], [36.4696, 52.3507, 220000]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 25,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_cf6f908a5e8174e5cbd22543cd0e5e05.addTo(map_2a7641933130eecf7e9dfec592190f4a);
+        
+    
+            var layer_control_b64bda4fa379d54ece20d425cfcecee3_layers = {
+                base_layers : {
+                    "OSM" : tile_layer_5cd11d2912447928a508419b3fb0c769,
+                    "Light" : tile_layer_d83e409999f9b9f3298fdf70b770f943,
+                    "Dark" : tile_layer_0d6e6d9f531f9f03e0d6e7d5ea60cfa0,
+                },
+                overlays :  {
+                    "\u062c\u0627\u0647\u0627\u06cc \u062f\u06cc\u062f\u0646\u06cc" : marker_cluster_c0aa4a27e08434e421b0f54be5a8dd39,
+                    "macro_element_cf6f908a5e8174e5cbd22543cd0e5e05" : heat_map_cf6f908a5e8174e5cbd22543cd0e5e05,
+                },
+            };
+            let layer_control_b64bda4fa379d54ece20d425cfcecee3 = L.control.layers(
+                layer_control_b64bda4fa379d54ece20d425cfcecee3_layers.base_layers,
+                layer_control_b64bda4fa379d54ece20d425cfcecee3_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_2a7641933130eecf7e9dfec592190f4a);
+
+        
+</script>
+</html>
